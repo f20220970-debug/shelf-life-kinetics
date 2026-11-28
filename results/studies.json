@@ -1,0 +1,362 @@
+{
+  "Ascorbic acid serum": {
+    "active": "Ascorbic Acid",
+    "note": "Oxidation is first order in ascorbic acid while oxygen is in excess, which it is in a part-filled bottle.",
+    "true_order": 1,
+    "order": 1,
+    "order_correct": true,
+    "order_r2": 0.99999,
+    "order_reason": "chosen on the arm that degraded 76%, R2 1.0000",
+    "orders_rejected_for_curvature": 0,
+    "true_ea_kj_mol": 65.0,
+    "per_temperature": {
+      "25": {
+        "k_per_day": 0.0022080760667329913,
+        "r2": 0.97053,
+        "k_true": 0.0022,
+        "pct_degraded": 17.3,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.96402,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.97053,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.97557,
+            "residuals": "random"
+          }
+        ]
+      },
+      "30": {
+        "k_per_day": 0.003234964921708751,
+        "r2": 0.99713,
+        "k_true": 0.00339033,
+        "pct_degraded": 23.3,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.99807,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.99713,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.99392,
+            "residuals": "random"
+          }
+        ]
+      },
+      "40": {
+        "k_per_day": 0.007641673015455484,
+        "r2": 0.99724,
+        "k_true": 0.00772482,
+        "pct_degraded": 46.9,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.98571,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.99724,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.99425,
+            "residuals": "random"
+          }
+        ]
+      },
+      "50": {
+        "k_per_day": 0.01691033002792737,
+        "r2": 0.99999,
+        "k_true": 0.01672629,
+        "pct_degraded": 75.8,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.96262,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.99999,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.96519,
+            "residuals": "random"
+          }
+        ]
+      }
+    },
+    "shelf_life": {
+      "activation_energy_kj_mol": 65.8,
+      "activation_energy_ci95": [
+        60.6,
+        70.9
+      ],
+      "arrhenius_r2": 0.9993,
+      "arrhenius_linear": true,
+      "arrhenius_note": "single mechanism is a reasonable assumption over this range",
+      "k_at_25c_per_day": 0.002152862691366376,
+      "t90_days_at_25c": 48.9,
+      "t90_months_at_25c": 1.6,
+      "reaction_order": 1
+    },
+    "has_second_mechanism": false
+  },
+  "Suspension, active settling": {
+    "active": "Azelaic Acid",
+    "note": "Loss from a saturated suspension is zero order: the dissolved concentration is held constant by the solid reservoir, so fitting first order here is the classic error.",
+    "true_order": 0,
+    "order": 0,
+    "order_correct": true,
+    "order_r2": 0.99938,
+    "order_reason": "chosen on the arm that degraded 46%, R2 0.9994",
+    "orders_rejected_for_curvature": 0,
+    "true_ea_kj_mol": 42.0,
+    "per_temperature": {
+      "25": {
+        "k_per_day": 0.14369604169056124,
+        "r2": 0.90069,
+        "k_true": 0.0015,
+        "pct_degraded": 13.9,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.90069,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.90402,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.90588,
+            "residuals": "random"
+          }
+        ]
+      },
+      "30": {
+        "k_per_day": 0.18920118911539416,
+        "r2": 0.936,
+        "k_true": 0.00198359,
+        "pct_degraded": 17.8,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.936,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.94416,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.94972,
+            "residuals": "random"
+          }
+        ]
+      },
+      "40": {
+        "k_per_day": 0.3539800698678484,
+        "r2": 0.99072,
+        "k_true": 0.00337712,
+        "pct_degraded": 28.3,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.99072,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.99106,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.98826,
+            "residuals": "random"
+          }
+        ]
+      },
+      "50": {
+        "k_per_day": 0.5404798307843787,
+        "r2": 0.99938,
+        "k_true": 0.00556337,
+        "pct_degraded": 46.3,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.99938,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.99191,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.9704,
+            "residuals": "random"
+          }
+        ]
+      }
+    },
+    "shelf_life": {
+      "activation_energy_kj_mol": 43.3,
+      "activation_energy_ci95": [
+        34.4,
+        52.2
+      ],
+      "arrhenius_r2": 0.9954,
+      "arrhenius_linear": true,
+      "arrhenius_note": "single mechanism is a reasonable assumption over this range",
+      "k_at_25c_per_day": 0.1446945684270258,
+      "t90_days_at_25c": 69.1,
+      "t90_months_at_25c": 2.3,
+      "reaction_order": 0
+    },
+    "has_second_mechanism": false
+  },
+  "Emulsion with a phase failure": {
+    "active": "Retinol",
+    "note": "Above 40 C the emulsion begins to coalesce and the active partitions into a phase where it degrades far faster. Real at 50 C, absent at 25 C.",
+    "true_order": 1,
+    "order": 1,
+    "order_correct": true,
+    "order_r2": 0.99996,
+    "order_reason": "chosen on the arm that degraded 99%, R2 1.0000",
+    "orders_rejected_for_curvature": 0,
+    "true_ea_kj_mol": 70.0,
+    "per_temperature": {
+      "25": {
+        "k_per_day": 0.0034744327336254112,
+        "r2": 0.98577,
+        "k_true": 0.0035,
+        "pct_degraded": 26.2,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.99049,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.98577,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.97704,
+            "residuals": "random"
+          }
+        ]
+      },
+      "30": {
+        "k_per_day": 0.005611089750415755,
+        "r2": 0.99497,
+        "k_true": 0.00557616,
+        "pct_degraded": 38.2,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.99739,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.99497,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.98276,
+            "residuals": "random"
+          }
+        ]
+      },
+      "40": {
+        "k_per_day": 0.01721474693582453,
+        "r2": 0.99977,
+        "k_true": 0.01753607,
+        "pct_degraded": 76.3,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.95858,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.99977,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.96829,
+            "residuals": "random"
+          }
+        ]
+      },
+      "50": {
+        "k_per_day": 0.05432920005533162,
+        "r2": 0.99996,
+        "k_true": 0.05488945,
+        "pct_degraded": 99.0,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.74277,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.99999,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.7897,
+            "residuals": "random"
+          }
+        ]
+      }
+    },
+    "shelf_life": {
+      "activation_energy_kj_mol": 88.6,
+      "activation_energy_ci95": [
+        75.5,
+        101.8
+      ],
+      "arrhenius_r2": 0.9976,
+      "arrhenius_linear": true,
+      "arrhenius_note": "single mechanism is a reasonable assumption over this range",
+      "k_at_25c_per_day": 0.0032727025003282968,
+      "t90_days_at_25c": 32.2,
+      "t90_months_at_25c": 1.1,
+      "reaction_order": 1
+    },
+    "has_second_mechanism": true
+  }
+}

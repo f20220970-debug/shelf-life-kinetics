@@ -1,0 +1,22 @@
+name: ci
+on:
+  push: {branches: [main]}
+  pull_request:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: Order recovery against truth
+        run: python -m src.study
+      - name: Shelf life and the mechanism check
+        run: python -m src.kinetics
+      - run: pytest -q
+      - name: Rebuild the page and fail if it drifted
+        run: |
+          python -m src.report
+          git diff --exit-code -- docs/index.html

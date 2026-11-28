@@ -1,0 +1,547 @@
+{
+  "Ascorbic acid serum": {
+    "active": "Ascorbic Acid",
+    "note": "Oxidation is first order in ascorbic acid while oxygen is in excess, which it is in a part-filled bottle.",
+    "true_order": 1,
+    "order": 1,
+    "order_correct": true,
+    "order_r2": 0.99985,
+    "order_reason": "chosen on the arm that degraded 76%, R2 0.9999",
+    "orders_rejected_for_curvature": 9,
+    "true_ea_kj_mol": 65.0,
+    "per_temperature": {
+      "25": {
+        "k_per_day": 0.0022080760667329913,
+        "r2": 0.97053,
+        "k_true": 0.0022,
+        "pct_degraded": 17.3,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.96402,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.97053,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.97557,
+            "residuals": "random"
+          }
+        ]
+      },
+      "30": {
+        "k_per_day": 0.003234964921708751,
+        "r2": 0.99713,
+        "k_true": 0.00339033,
+        "pct_degraded": 23.3,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.99807,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.99713,
+            "residuals": "curved"
+          },
+          {
+            "order": 2,
+            "r2": 0.99392,
+            "residuals": "curved"
+          }
+        ]
+      },
+      "35": {
+        "k_per_day": 0.005068745953104265,
+        "r2": 0.99376,
+        "k_true": 0.00515189,
+        "pct_degraded": 34.1,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.98605,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.99376,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.99529,
+            "residuals": "random"
+          }
+        ]
+      },
+      "40": {
+        "k_per_day": 0.007908863575907503,
+        "r2": 0.99997,
+        "k_true": 0.00772482,
+        "pct_degraded": 48.5,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.99145,
+            "residuals": "curved"
+          },
+          {
+            "order": 1,
+            "r2": 0.99997,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.99208,
+            "residuals": "curved"
+          }
+        ]
+      },
+      "45": {
+        "k_per_day": 0.011504595444474028,
+        "r2": 0.99914,
+        "k_true": 0.01143617,
+        "pct_degraded": 62.5,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.98023,
+            "residuals": "curved"
+          },
+          {
+            "order": 1,
+            "r2": 0.99914,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.97833,
+            "residuals": "curved"
+          }
+        ]
+      },
+      "50": {
+        "k_per_day": 0.016855522155452135,
+        "r2": 0.99985,
+        "k_true": 0.01672629,
+        "pct_degraded": 75.7,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.96676,
+            "residuals": "curved"
+          },
+          {
+            "order": 1,
+            "r2": 0.99985,
+            "residuals": "curved"
+          },
+          {
+            "order": 2,
+            "r2": 0.96138,
+            "residuals": "curved"
+          }
+        ]
+      }
+    },
+    "shelf_life": {
+      "mechanism_check": {
+        "checkable": true,
+        "ea_all_arms": 66.0,
+        "ea_cold_arms_only": 63.4,
+        "cold_arms_used_c": [
+          25,
+          30,
+          35
+        ],
+        "relative_gap": 0.041,
+        "r2_all_arms": 0.9992,
+        "second_mechanism_suspected": false,
+        "k25_ratio_cold_over_full": 1.01,
+        "note": "cold arms agree with the full range; one mechanism is a reasonable assumption"
+      },
+      "activation_energy_kj_mol": 66.0,
+      "activation_energy_ci95": [
+        63.4,
+        68.6
+      ],
+      "arrhenius_r2": 0.9992,
+      "arrhenius_linear": true,
+      "arrhenius_note": "single mechanism is a reasonable assumption over this range",
+      "k_at_25c_per_day": 0.002157418414750807,
+      "t90_days_at_25c": 48.8,
+      "t90_months_at_25c": 1.6,
+      "reaction_order": 1
+    },
+    "has_second_mechanism": false
+  },
+  "Suspension, active settling": {
+    "active": "Azelaic Acid",
+    "note": "Loss from a saturated suspension is zero order: the dissolved concentration is held constant by the solid reservoir, so fitting first order here is the classic error.",
+    "true_order": 0,
+    "order": 0,
+    "order_correct": true,
+    "order_r2": 0.99687,
+    "order_reason": "chosen on the arm that degraded 47%, R2 0.9969",
+    "orders_rejected_for_curvature": 5,
+    "true_ea_kj_mol": 42.0,
+    "per_temperature": {
+      "25": {
+        "k_per_day": 0.14369604169056124,
+        "r2": 0.90069,
+        "k_true": 0.0015,
+        "pct_degraded": 13.9,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.90069,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.90402,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.90588,
+            "residuals": "random"
+          }
+        ]
+      },
+      "30": {
+        "k_per_day": 0.18920118911539416,
+        "r2": 0.936,
+        "k_true": 0.00198359,
+        "pct_degraded": 17.8,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.936,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.94416,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.94972,
+            "residuals": "random"
+          }
+        ]
+      },
+      "35": {
+        "k_per_day": 0.2769087393378271,
+        "r2": 0.98422,
+        "k_true": 0.0025994,
+        "pct_degraded": 21.8,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.98422,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.9856,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.98544,
+            "residuals": "random"
+          }
+        ]
+      },
+      "40": {
+        "k_per_day": 0.3222334349236831,
+        "r2": 0.99814,
+        "k_true": 0.00337712,
+        "pct_degraded": 27.8,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.99814,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.99636,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.99042,
+            "residuals": "curved"
+          }
+        ]
+      },
+      "45": {
+        "k_per_day": 0.44405125246713345,
+        "r2": 0.99798,
+        "k_true": 0.00435157,
+        "pct_degraded": 37.2,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.99798,
+            "residuals": "curved"
+          },
+          {
+            "order": 1,
+            "r2": 0.99942,
+            "residuals": "curved"
+          },
+          {
+            "order": 2,
+            "r2": 0.99268,
+            "residuals": "curved"
+          }
+        ]
+      },
+      "50": {
+        "k_per_day": 0.5688892876238564,
+        "r2": 0.99687,
+        "k_true": 0.00556337,
+        "pct_degraded": 47.2,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.99687,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.99037,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.96815,
+            "residuals": "curved"
+          }
+        ]
+      }
+    },
+    "shelf_life": {
+      "mechanism_check": {
+        "checkable": true,
+        "ea_all_arms": 43.9,
+        "ea_cold_arms_only": 50.1,
+        "cold_arms_used_c": [
+          25,
+          30,
+          35
+        ],
+        "relative_gap": 0.124,
+        "r2_all_arms": 0.9936,
+        "second_mechanism_suspected": false,
+        "k25_ratio_cold_over_full": 0.974,
+        "note": "cold arms agree with the full range; one mechanism is a reasonable assumption"
+      },
+      "activation_energy_kj_mol": 43.9,
+      "activation_energy_ci95": [
+        39.0,
+        48.8
+      ],
+      "arrhenius_r2": 0.9936,
+      "arrhenius_linear": true,
+      "arrhenius_note": "single mechanism is a reasonable assumption over this range",
+      "k_at_25c_per_day": 0.14469833889913272,
+      "t90_days_at_25c": 69.1,
+      "t90_months_at_25c": 2.3,
+      "reaction_order": 0
+    },
+    "has_second_mechanism": false
+  },
+  "Emulsion with a phase failure": {
+    "active": "Retinol",
+    "note": "A stabilised retinol emulsion, about 6 months of shelf life, so the accelerated arm has to run 6 months before enough has degraded to fit anything. Above 40 C the emulsion begins to coalesce and the active partitions into a phase where it degrades far faster -- real at 50 C, absent at 25 C.",
+    "true_order": 1,
+    "order": 1,
+    "order_correct": true,
+    "order_r2": 0.99985,
+    "order_reason": "chosen on the arm that degraded 84%, R2 0.9999",
+    "orders_rejected_for_curvature": 7,
+    "true_ea_kj_mol": 70.0,
+    "per_temperature": {
+      "25": {
+        "k_per_day": 0.00047989420048605324,
+        "r2": 0.85831,
+        "k_true": 0.00057,
+        "pct_degraded": 8.2,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.85841,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.85831,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.85805,
+            "residuals": "random"
+          }
+        ]
+      },
+      "30": {
+        "k_per_day": 0.0010092110544998609,
+        "r2": 0.9582,
+        "k_true": 0.00090812,
+        "pct_degraded": 15.1,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.9561,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.9582,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.95972,
+            "residuals": "random"
+          }
+        ]
+      },
+      "35": {
+        "k_per_day": 0.0013308885147482463,
+        "r2": 0.98391,
+        "k_true": 0.0014251,
+        "pct_degraded": 20.7,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.98296,
+            "residuals": "random"
+          },
+          {
+            "order": 1,
+            "r2": 0.98391,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.98308,
+            "residuals": "random"
+          }
+        ]
+      },
+      "40": {
+        "k_per_day": 0.0030972363927712094,
+        "r2": 0.99852,
+        "k_true": 0.00310445,
+        "pct_degraded": 42.4,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.98739,
+            "residuals": "curved"
+          },
+          {
+            "order": 1,
+            "r2": 0.99852,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.99552,
+            "residuals": "curved"
+          }
+        ]
+      },
+      "45": {
+        "k_per_day": 0.0056527765693584935,
+        "r2": 0.99966,
+        "k_true": 0.00558919,
+        "pct_degraded": 64.0,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.97058,
+            "residuals": "curved"
+          },
+          {
+            "order": 1,
+            "r2": 0.99966,
+            "residuals": "curved"
+          },
+          {
+            "order": 2,
+            "r2": 0.97991,
+            "residuals": "curved"
+          }
+        ]
+      },
+      "50": {
+        "k_per_day": 0.010280329554087997,
+        "r2": 0.99985,
+        "k_true": 0.01041725,
+        "pct_degraded": 84.2,
+        "all_orders": [
+          {
+            "order": 0,
+            "r2": 0.92485,
+            "residuals": "curved"
+          },
+          {
+            "order": 1,
+            "r2": 0.99985,
+            "residuals": "random"
+          },
+          {
+            "order": 2,
+            "r2": 0.93216,
+            "residuals": "curved"
+          }
+        ]
+      }
+    },
+    "shelf_life": {
+      "mechanism_check": {
+        "checkable": true,
+        "ea_all_arms": 97.6,
+        "ea_cold_arms_only": 78.1,
+        "cold_arms_used_c": [
+          25,
+          30,
+          35
+        ],
+        "relative_gap": 0.25,
+        "r2_all_arms": 0.9892,
+        "second_mechanism_suspected": true,
+        "k25_ratio_cold_over_full": 1.108,
+        "note": "the hottest arm disagrees with the cold ones: a second mechanism is active up there, so the full-range fit overstates shelf life at 25 C"
+      },
+      "t90_months_cold_arms_only": 6.7,
+      "overstatement_months": 0.7,
+      "activation_energy_kj_mol": 97.6,
+      "activation_energy_ci95": [
+        83.4,
+        111.7
+      ],
+      "arrhenius_r2": 0.9892,
+      "arrhenius_linear": true,
+      "arrhenius_note": "single mechanism is a reasonable assumption over this range",
+      "k_at_25c_per_day": 0.0004662047580625149,
+      "t90_days_at_25c": 226.0,
+      "t90_months_at_25c": 7.4,
+      "reaction_order": 1
+    },
+    "has_second_mechanism": true
+  }
+}
